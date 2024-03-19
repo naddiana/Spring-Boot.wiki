@@ -27,12 +27,10 @@ end
 
 | Code Version | Commit | Project |
 | -------------| ------ | ------- |
-| [[GitHub code v0.1]   | create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service | [[project v0.1] |
-| [[GitHub code v0.2]
-| @Controller with `populate `method & **H2 db memo** | [[project v0.2]|
-| [[GitHub code v0.3]
-| CRUD operations API Rest & Postman | [[project v0.3]|
-| [[GitHub code v0.4] | [[project v0.4]|
+| GitHub code v0.1   | create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service | project v0.1 |
+| GitHub code v0.2   | @Controller with `populate `method & **H2 db memo** | project v0.2|
+| GitHub code v0.3   | CRUD operations API Rest & Postman | project v0.3|
+| GitHub code v0.4   |                                    | project v0.4|
 
 # Summary
 
