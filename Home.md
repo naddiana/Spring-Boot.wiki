@@ -25,10 +25,9 @@ end
 
 # Code iterations
 
-| Code Version | Commit | Project | Commit |
-| --- | --- | --- | --- |
-| [[GitHub code v0.1]
-| create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service | [[project v0.1] |
+| Code Version | Commit | Project |
+| -------------| ------ | ------- |
+| [[GitHub code v0.1]   | create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service | [[project v0.1] |
 | [[GitHub code v0.2]
 | @Controller with `populate `method & **H2 db memo** | [[project v0.2]|
 | [[GitHub code v0.3]
