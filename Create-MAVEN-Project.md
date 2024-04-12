@@ -51,6 +51,29 @@ Maven Project from [Spring Boot init](https://start.spring.io/)
 
 ## Controller & Service
 
+[Simulation Rest Controller](https://github.com/naddiana/Spring-Boot/blob/main/simulations/src/main/java/com/example/demo/SimulationRestController.java)
+
+[Simulation Web Controller](https://github.com/naddiana/Spring-Boot/blob/main/simulations/src/main/java/com/example/demo/SimulationWebController.java)
+
+[Simulation Service](https://github.com/naddiana/Spring-Boot/blob/main/simulations/src/main/java/com/example/demo/SimulationService.java)
+
+## Templates
+
+[simulaions.html](https://github.com/naddiana/Spring-Boot/blob/main/simulations/src/main/resources/templates/simulations.html)
+
+# Outputs & running
+
+## Screenshots running
+
+### Web
+![web_simulation](https://github.com/naddiana/Spring-Boot/assets/116998981/aa329239-43a1-406e-9804-c7f60d2e10fc)
+
+![Simulation_home](https://github.com/naddiana/Spring-Boot/assets/116998981/2ac48a98-dc88-41a3-bcb1-164ab6ff9d53)
+
+### API rest
+![web_simulation2](https://github.com/naddiana/Spring-Boot/assets/116998981/381be23a-304d-44f3-8482-dab5ff3bd2d3)
+
+![API_rest](https://github.com/naddiana/Spring-Boot/assets/116998981/04a69fa9-b17d-4e56-b37a-b737d5626ce9)
 
 
 
