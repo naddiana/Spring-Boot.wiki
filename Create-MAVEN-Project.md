@@ -1,13 +1,13 @@
 # Create project
 
-![Create project Spring Boot](https://github.com/naddiana/Spring-Boot/assets/116998981/3e5a9b6c-99d1-4b4f-9cb8-3bcb3baa8e2d)
+![create project](https://github.com/naddiana/Spring-Boot/assets/116998981/e7688650-445e-4c60-bcfd-7021b7b31715)
 [Create project](https://start.spring.io/)
 
 # Project
 * IDE: IntelliJIdea Community 2023.3
 
 ### Project structure
-
+![project structure](https://github.com/naddiana/Spring-Boot/assets/116998981/e4df685f-0e58-4660-b817-fcf57ca0a712)
 
 ## Dependencies
 
