@@ -64,3 +64,23 @@ One of the notable features of H2 Database is its ability to run in embedded mod
 
 ## H2 connection
 
+![H2](https://github.com/naddiana/Spring-Boot/assets/116998981/fd91914e-bc87-418b-8221-b90234cd27c5)
+
+Upon startup, Spring Boot initializes a connection pool using HikariCP, a high-performance JDBC connection pooling library. It logs the addition of a connection named conn0, indicating the successful creation of the connection to the H2 in-memory database.
+
+The URL jdbc:h2:mem:0f74afd0-eefb-4b37-af9f-64249cb2ffa2 specifies the database connection details, including the database type (H2), the in-memory storage (mem), and a unique identifier (0f74afd0-eefb-4b37-af9f-64249cb2ffa2).
+
+Subsequently, Spring Boot confirms the completion of the startup process for the Hikari connection pool, indicating that it's ready to handle database connections.
+
+Additionally, Spring Boot autoconfigures the H2 console, making it available at the '/h2-console' **endpoint**.
+![h2Endpoint](https://github.com/naddiana/Spring-Boot/assets/116998981/bace0955-4b9e-4ed8-91db-b42068f760b6)
+
+## Step-by-step open web console
+
+1. **URL**: Navigate to `http://localhost:8083/h2-console`
+2. **Select H2 Embedded:** Choose the H2 embedded database option
+3. **Driver Class and JDBC URL:** `Use org.h2.Driver` as the driver class and `jdbc:h2:mem:database-connection-unique-id` as the JDBC URL
+4. **Username and Password:** Enter `sa` as both the username and no password
+
+![stepByStepH2](https://github.com/naddiana/Spring-Boot/assets/116998981/2e2bffe3-7051-4bd8-bcd2-22d8c8a1a1f3)
+
