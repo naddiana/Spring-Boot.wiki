@@ -84,3 +84,32 @@ Additionally, Spring Boot autoconfigures the H2 console, making it available at 
 
 ![stepByStepH2](https://github.com/naddiana/Spring-Boot/assets/116998981/2e2bffe3-7051-4bd8-bcd2-22d8c8a1a1f3)
 
+### DDL
+```
+**spring.jpa.hibernate.ddl-auto**
+
+Specifically, the spring.jpa.hibernate.ddl-auto property is used to control how Hibernate generates or updates the database schema.
+
+The available options are create, create-drop, update, validate, and none.
+```
+
+## H2 console
+![H2Console](https://github.com/naddiana/Spring-Boot/assets/116998981/1b97d97f-2fb0-41f8-be9c-5e27a76250d0)
+
+# Outputs & Running
+## Screenshots
+### H2 DB
+![terminalH2](https://github.com/naddiana/Spring-Boot/assets/116998981/1a84276c-0ceb-4040-9601-8a9ea82aa650)
+![H2Console8089](https://github.com/naddiana/Spring-Boot/assets/116998981/4f2bc3c5-bba3-4026-9538-c4172253b4fe)
+
+API rest
+
+First at all, you should **populate** your db table `simulations`:
+
+`http://localhost:8089/api/v1/simulation/populate`
+
+and then, fetch data:
+
+`http://localhost:8089/api/v1/simulation/simulations`
+
+![APIrest8089](https://github.com/naddiana/Spring-Boot/assets/116998981/0925e6de-1a25-4bf2-abb6-9c0aca942863)
