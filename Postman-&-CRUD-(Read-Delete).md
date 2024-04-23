@@ -93,3 +93,4 @@ public class SimulationRestController {
 ## Output
 ![postmanDelete](https://github.com/naddiana/Spring-Boot/assets/116998981/031b9fe8-4271-4641-89d6-af01b630d8c9)
 ![H2Console8089](https://github.com/naddiana/Spring-Boot/assets/116998981/101f233e-52bb-4d05-8b76-8c662c8476b7)
+![postmanDelete1](https://github.com/naddiana/Spring-Boot/assets/116998981/35dbd566-5003-4822-8705-c067e05c4cf2)
