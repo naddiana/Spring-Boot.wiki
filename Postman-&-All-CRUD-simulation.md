@@ -1,1 +1,1 @@
-Aquí creamos los dominios y trabajamos con RestController. De ese modo eliminaremos la clase SimulationWebController.
+In this version we create the domains and work with RestController. In this way we will eliminate the SimulationWebController class.
