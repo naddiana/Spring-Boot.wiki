@@ -36,3 +36,50 @@ Annotations:
 * `@JoinColumn`: Customizes join column. Example: Specifies foreign key column in @ManyToOne or @OneToOne relationships. Annotation: @JoinColumn(name = "PLAYER_FK").
 * `@JsonIgnore:` Excludes field from serialization/deserialization. Example: Hides sensitive or irrelevant data in JSON responses. Annotation: @JsonIgnore.
 
+### Player
+![Player](https://github.com/naddiana/Spring-Boot/assets/116998981/2eca5f82-11c6-40a9-8c4c-df625b093d3e)
+![Player1](https://github.com/naddiana/Spring-Boot/assets/116998981/12ac05e4-3255-44b5-b0e1-3750f0afe2aa)
+
+### Simulation
+![Simulation](https://github.com/naddiana/Spring-Boot/assets/116998981/437c5f13-83cf-4434-a37e-6e69f2991e5c)
+![Simulation1](https://github.com/naddiana/Spring-Boot/assets/116998981/af3a7668-4e07-4186-942f-d79a508ff648)
+
+# DataBase
+## H2 in-memory configuration
+**datasource**
+
+[application.properties](https://github.com/naddiana/Spring-Boot/blob/master/src/main/resources/application.properties)
+
+![application properties1](https://github.com/naddiana/Spring-Boot/assets/116998981/685a010d-a025-4d5e-baa7-7fac4b3c3b7d)
+
+# CRUD Repository
+[PlayerRepository](https://github.com/naddiana/Spring-Boot/blob/master/src/main/java/repository/PlayerRepository.java)
+
+[SimulationRepository](https://github.com/naddiana/Spring-Boot/blob/master/src/main/java/repository/SimulationRepository.java)
+![Player+Simulation_Repositiry](https://github.com/naddiana/Spring-Boot/assets/116998981/43aa2df9-68c0-4f66-85b1-eb0552785291)
+
+# Populate DB with fake data
+
+Fake data for `simulation` object
+
+![SimulationRepository](https://github.com/naddiana/Spring-Boot/assets/116998981/b651585d-7d34-4aa8-92e8-0b6c98f23a40)
+
+## Command line runner
+**Runner**
+[RunnerFillingDB.java](https://github.com/naddiana/Spring-Boot/blob/master/src/main/java/utils/RunnerFillingDB.java)
+
+## Service to Populate DB
+
+### Player & Simulation
+
+[PlayerService](https://github.com/naddiana/Spring-Boot/blob/master/src/main/java/service/PlayerService.java)
+[SimulationService](https://github.com/naddiana/Spring-Boot/blob/master/src/main/java/service/SimulationService.java)
+
+We need to **assign** player to simulation related to `@ManyToOne` relationship (the _many _side). When `JPA` writes objects to DB table/columns, there must be the `id` from `player` as **Foreign Key** in `simulation` table.
+
+`simulation` table must have a column with the **Foreign Key** from `player`: `PLAYER_FK`
+
+In Java `player` is an object. In **DB**, `simulation` table, `player` is an `id` (`PLAYER_FK`), `player` id as a **Foreign Key**
+
+
+
