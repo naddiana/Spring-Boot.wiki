@@ -81,5 +81,43 @@ We need to **assign** player to simulation related to `@ManyToOne` relationship 
 
 In Java `player` is an object. In **DB**, `simulation` table, `player` is an `id` (`PLAYER_FK`), `player` id as a **Foreign Key**
 
+```
+public void populate() {
 
+        // locale in english
+        Faker faker = new Faker(new Locale("en-GB"));
+        List<Simulation> simulations;
+        // ref variable creation UUID
+        String uniqueID;
+
+        for (int i = 0; i <10 ; i++ ){
+
+            uniqueID = UUID.randomUUID().toString();
+            Player player =  new Player();
+            player.setId(uniqueID);
+            player.setActive(true);
+            player.setPlayer( faker.artist().name());
+            player.setAge(faker.number().numberBetween(10, 100));
+
+            simulations = simulationService.createFakeSimulations();
+
+            for (int j = 0; j <10 ; j++ ) {
+                player.addSimulation(simulations.get(j));
+            }
+            playerRepository.save(player);
+
+        }
+}
+```
+# Controller
+### Rest Controller
+
+![Controller](https://github.com/naddiana/Spring-Boot/assets/116998981/552d0147-f95e-4c06-9b4c-a4645a76e8b5)
+
+## Output
+### H2 console
+
+`http://localhost:8089/h2-console/`
+
+`SELECT * FROM PLAYER`
 
