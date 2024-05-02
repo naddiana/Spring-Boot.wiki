@@ -121,3 +121,18 @@ public void populate() {
 
 `SELECT * FROM PLAYER`
 
+![H2_Player](https://github.com/naddiana/Spring-Boot/assets/116998981/740c8803-ad4e-419b-b50b-2e0899a6da01)
+
+`SELECT * FROM SIMULATION `
+
+![H2_Simulation](https://github.com/naddiana/Spring-Boot/assets/116998981/58f78df7-aa25-4130-b893-a34fda19a2e4)
+
+## Postman API Rest
+
+`http://localhost:8089/api/v1/player/players`
+
+
+![Postman](https://github.com/naddiana/Spring-Boot/assets/116998981/8ee023f8-604e-4c4d-9045-3abcc98a59e5)
+
+
+
